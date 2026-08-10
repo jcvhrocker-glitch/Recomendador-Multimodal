@@ -1,0 +1,7 @@
+{
+    "embedding_model": "intfloat/e5-base-v2",
+    "embedding_dimension": 768,
+    "index_type": "IndexFlatIP",
+    "similarity": "cosine",
+    "number_products": 1306951
+}

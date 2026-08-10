@@ -1,0 +1,7 @@
+{
+    "embedding_model": "all-MiniLM-L6-v2",
+    "embedding_dimension": 384,
+    "index_type": "IndexFlatIP",
+    "similarity": "cosine",
+    "number_products": 1306951
+}
